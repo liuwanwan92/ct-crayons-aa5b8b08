@@ -1,0 +1,7 @@
+/components*
+/.vuepress/public/scripts*
+/.vuepress/public/css*
+/core*
+/crayons-custom-objects*
+/versions*
+scripts/version.json

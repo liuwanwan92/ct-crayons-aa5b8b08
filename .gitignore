@@ -1,0 +1,7 @@
+.DS_Store
+node_modules/
+storybook-dist/
+www-dist/
+.idea/
+.npmrc
+packages/crayons-extended/crayons-core
