@@ -20,6 +20,8 @@ Please refer to the usage guidelines [here](https://crayons.freshworks.com/intro
 
 You can refer to the documentation on the [Crayons Website](https://crayons.freshworks.com).
 
+Maintaining the documentation site itself? See [`www/MAINTAINING.md`](www/MAINTAINING.md) for how the site's table of contents, examples, and version pages are generated and built — including what's script-generated vs. hand-editable and the pre-launch self-check.
+
 ### Framework Wrappers
 
 Crayons provides a wrapper for web components for various `Frontend frameworks`. At present a wrapper for **React** is available. For more information, check [here](https://crayons.freshworks.com/frameworks/react)

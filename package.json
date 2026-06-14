@@ -46,7 +46,7 @@
     "update-tag:next": "sh ./scripts/update_tag_next.sh",
     "update-latest": "npm run get-translations && npm run build && HUSKY_INSTALL=1 HUSKY_SKIP_HOOKS=1 lerna version --conventional-commits --conventional-graduate --create-release github && npm run clean-changelog && npm run update-tag:latest",
     "update-latest:ci": "npm run get-translations && npm run build && HUSKY_INSTALL=1 HUSKY_SKIP_HOOKS=1 lerna version --conventional-commits --conventional-graduate --create-release github --yes && npm run clean-changelog && npm run update-tag:latest",
-    "version:add": "node www/scripts/add-version"
+    "version:add": "node www/scripts/addversion.js"
   },
   "keywords": [
     "crayons",

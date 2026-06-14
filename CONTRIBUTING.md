@@ -47,7 +47,7 @@ Crayons uses `monorepo` setup. There are 3 packages under packages folder. Uses 
 7. To install/uninstall any new dependency for a package , use `npm install / uninstall <<dependency>> --workspace=<<packagename>>`. You can find the name of the workspace under each package's package.json.
 8. `cd packages/crayons-core` and `npm run start` will start the dev server. You can make changes in `src/index.html` to see live changes in the browser.
 9. `npm run test` to run the test
-10. To build storybook / docs site, go to root folder and run npm run build. `Docs site -> www-dist, Storybook -> docs/storybook-dist`
+10. To build storybook / docs site, go to root folder and run npm run build. `Docs site -> www-dist, Storybook -> docs/storybook-dist`. For how the docs site is generated and built (what's generated vs. hand-editable, how versions and examples flow onto it, troubleshooting), see [`www/MAINTAINING.md`](www/MAINTAINING.md).
 11. Always run `npm run build` from root folder before commiting changes so that readme files are in sync.
 12. You can generate a component by running `npm run generate` in `packages/crayons-core` directory.
 13. `scss` variables and mixins are present in `styles` folder.

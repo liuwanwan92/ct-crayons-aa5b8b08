@@ -24,3 +24,7 @@ Merge `main` branch into `next` branch post releasing stable version.
 The above release process is described as below:
 
 <img alt="Release Process" src=".github/assets/crayons-release.svg">
+
+## Documentation site
+
+Releasing a version also affects the docs site at <https://crayons.freshworks.com>: once a version is published to npm, its entry must be added to the site's `version.json` (via `npm run version:add`) and re-uploaded to S3 so it appears under **Versions**. For how the docs site is built, how a version flows onto it, and the pre-launch self-check, see [`www/MAINTAINING.md`](www/MAINTAINING.md).
